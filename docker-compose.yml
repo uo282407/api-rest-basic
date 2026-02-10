@@ -1,0 +1,9 @@
+services:
+  api-rest-basic:
+    image: api-rest-basic # nome de la imaxe del contenedor
+    build: ./  # xeneración de la imaxe a partir de Dockerfile
+    container_name: api-rest-basic
+    environment:
+      - PORT=3000  # puertu d'escucha del contenedor
+    ports:
+      - "3000:3000"  # redireición del puertu 3000 del servidor al 3000 del contenedor
